@@ -1,12 +1,12 @@
 {
-  "totalSolved": 53,
+  "totalSolved": 54,
   "currentStreak": 2,
   "maxStreak": 10,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 35,
-    "medium": 9,
+    "medium": 10,
     "hard": 0,
     "basic": 9
   },
@@ -63,7 +63,8 @@
     "LeetCode_Most_Frequent_Even_Element": true,
     "LeetCode_Summary_Ranges": true,
     "GeeksForGeeks_Sum_of_Array": true,
-    "LeetCode_Palindrome_Number": true
+    "LeetCode_Palindrome_Number": true,
+    "LeetCode_Find_First_and_Last_Position_of_Element_in_Sorted_Array": true
   },
   "activityHistory": {
     "2026-09-24": 2,
@@ -95,9 +96,10 @@
     "2026-11-12": 1,
     "2026-11-13": 1,
     "2026-12-16": 1,
-    "2026-12-17": 1
+    "2026-12-17": 2
   },
   "todayProblems": [
-    "Palindrome Number"
+    "Palindrome Number",
+    "Find First and Last Position of Element in Sorted Array"
   ]
 }
