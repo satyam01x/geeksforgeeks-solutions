@@ -51,3 +51,4 @@
 | 49 | [Most Frequent Even Element](./LeetCode/Easy/Most%20Frequent%20Even%20Element) | [LeetCode](https://leetcode.com/problems/most-frequent-even-element/) | Easy | 12 Nov 2026 | 02:19 pm |
 | 50 | [Summary Ranges](./LeetCode/Easy/Summary%20Ranges) | [LeetCode](https://leetcode.com/problems/summary-ranges/) | Easy | 13 Nov 2026 | 06:30 pm |
 | 51 | [Sum of Array](./GeeksForGeeks/Basic/Sum%20of%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/sum-all-array-elements/1) | Basic | 16 Dec 2026 | 03:33 pm |
+| 52 | [Palindrome Number](./LeetCode/Easy/Palindrome%20Number) | [LeetCode](https://leetcode.com/problems/palindrome-number/) | Easy | 17 Dec 2026 | 11:52 am |
