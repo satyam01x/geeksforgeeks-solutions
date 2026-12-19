@@ -1,11 +1,11 @@
 {
-  "totalSolved": 55,
-  "currentStreak": 3,
+  "totalSolved": 56,
+  "currentStreak": 4,
   "maxStreak": 10,
-  "lastSyncDate": "2026-12-18",
+  "lastSyncDate": "2026-12-19",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 35,
+    "easy": 36,
     "medium": 11,
     "hard": 0,
     "basic": 9
@@ -65,7 +65,8 @@
     "GeeksForGeeks_Sum_of_Array": true,
     "LeetCode_Palindrome_Number": true,
     "LeetCode_Find_First_and_Last_Position_of_Element_in_Sorted_Array": true,
-    "LeetCode_Longest_Substring_Without_Repeating_Characters": true
+    "LeetCode_Longest_Substring_Without_Repeating_Characters": true,
+    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true
   },
   "activityHistory": {
     "2026-09-24": 2,
@@ -98,9 +99,10 @@
     "2026-11-13": 1,
     "2026-12-16": 1,
     "2026-12-17": 2,
-    "2026-12-18": 1
+    "2026-12-18": 1,
+    "2026-12-19": 1
   },
   "todayProblems": [
-    "Longest Substring Without Repeating Characters"
+    "Check If String Is a Prefix of Array"
   ]
 }
